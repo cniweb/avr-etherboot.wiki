@@ -39,4 +39,4 @@ When the bootloader starts executing, the following actions take place:
  - Program flash memory pages 
 * Jump to application (Address 0x0000) 
 
-See this page for a short introduction how to [getting started](https://github.com/cniweb/avr-etherboot/wiki/GettingStarted) with the bootloader. 
+See [getting started](https://github.com/cniweb/avr-etherboot/wiki/GettingStarted) for a short introduction how to get started with the bootloader. 
